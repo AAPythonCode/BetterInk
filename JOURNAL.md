@@ -27,7 +27,7 @@ Here's the actual image of our whiteboard:
 
 **Total time spent: 1.5h**
 
-## December 17th-22nd, 2026: Finished the Schematic!
+## December 22nd, 2026: Finished the Schematic!
 That took long. VERY long...
 
 Why? Well, we had to check *just a few* datasheets from all of the components that we promptly decided on, which we then used as guidelines to wire the components to the ESP32-S3! It wasn't much of a hassle, but there were quite a few pages in those documents!
@@ -60,7 +60,7 @@ Microphone:
 
 <img width="825" height="818" alt="Screenshot 2026-12-24 at 7 56 48 PM" src="https://github.com/user-attachments/assets/0b5d7e82-8333-469a-b3bb-85123b322383" />
 
-**Total time spent: ~14.5h - split over around a week**
+**Total time spent: ~20.5h - split over around a week**
 
 ## December 23rd-25th, 2026: Finished the PCB!
 Routing is a nightmare in itself. Now imagine 392 vias, 4 layers, and a good, *GOOD* amount of components sandwiched on a board. Those wires have to go somewhere, and even three layers (we were able to use the 3.3v layer for specific pins) almost barely fit! I had to route some components, and right after I was done, I had to somehow move half of the wires into some kind of non-existent space on the already-cluttered board to make space for other wires. 
@@ -95,4 +95,4 @@ Just In.2 (our life and savior tysm):
 
 <img width="570" height="682" alt="Screenshot 2026-12-25 at 11 25 48 AM" src="https://github.com/user-attachments/assets/88c0877b-014c-421a-990b-fe2d8066faa8" />
 
-**Total time spent: 11.5h - split over 3 days**
+**Total time spent: 13.5h - split over 3 days**
