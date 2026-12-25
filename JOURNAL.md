@@ -1,13 +1,10 @@
 ---
 title: "BetterInk"
-github: "https://github.com/AAPythonCode/BetterInk/"
+github: "[https://github.com/AAPythonCode/BetterInk/](https://github.com/AAPythonCode/BetterInk/)"
 description: "Everything in a watch, but better.™"
 created_at: "2026-12-06"
 total_time: "27.5h"
 ---
-
-**Collaborators: AAPythonCode and TheOtherTwinCoder (Ayaan Dhir and Aarnav Dhir**)
-
 
 ## December 15th, 2026: Planned the features
 
@@ -43,25 +40,23 @@ Moreover, we also had to add a few modules to help the other key features of thi
 
 Here's images of the final result for you to admire:
 
-‌
-
-**The full schematic (some of the critical components were already included from the original Watchy):**
+The full schematic (some of the critical components were already included from the original Watchy):
 
 <img width="1430" height="905" alt="Screenshot 2026-12-24 at 7 36 28 PM" src="https://github.com/user-attachments/assets/d7379aba-f1c5-4845-b765-8f307e06504c" />
 
-**The USB-C port:**
+The USB-C port:
 
 <img width="1178" height="744" alt="Screenshot 2026-12-24 at 7 37 49 PM" src="https://github.com/user-attachments/assets/3f03de28-f517-46ca-b155-e8b1452c54ca" />
 
-**Qwiic Port:**
+Qwiic Port:
 
 <img width="466" height="454" alt="Screenshot 2026-12-24 at 7 40 05 PM" src="https://github.com/user-attachments/assets/91c2d19c-2493-40a2-9de9-8e1d8f2ad6f6" />
 
-**GPS + E-Ink driver:**
+GPS + E-Ink driver:
 
 <img width="264" height="479" alt="Screenshot 2026-12-24 at 7 40 42 PM" src="https://github.com/user-attachments/assets/4c1e95a4-7271-47c7-9967-3c617927f282" />
 
-**Microphone:**
+Microphone:
 
 <img width="825" height="818" alt="Screenshot 2026-12-24 at 7 56 48 PM" src="https://github.com/user-attachments/assets/0b5d7e82-8333-469a-b3bb-85123b322383" />
 
@@ -76,29 +71,27 @@ Anyways, we were able to arrange the components with some space to spare for the
 
 Here's the final result (my hands hurt, so you'd better admire it or else 😈! but jokes aside it looks good):
 
-‌
-
-**3D model of the PCB w/ all components:**
+3D model of the PCB w/ all components:
 
 <img width="541" height="654" alt="Screenshot 2026-12-25 at 11 20 03 AM" src="https://github.com/user-attachments/assets/66e0a1f7-3906-4b34-9224-7928c1f61556" />
 
-**Full PCB (all layers on, you can see why it took sooo long!!!):**
+Full PCB (all layers on, you can see why it took sooo long!!!):
 
 <img width="631" height="746" alt="Screenshot 2026-12-25 at 11 21 00 AM" src="https://github.com/user-attachments/assets/c614c5f2-c8aa-43f8-8e1a-3b753cc2fcbd" />
 
-**Just F.Cu:**
+Just F.Cu:
 
 <img width="566" height="717" alt="Screenshot 2026-12-25 at 11 22 01 AM" src="https://github.com/user-attachments/assets/52d2bc28-38c7-4cb2-b538-d7c068af19ba" />
 
-**Just B.Cu:**
+Just B.Cu:
 
 <img width="579" height="719" alt="Screenshot 2026-12-25 at 11 24 21 AM" src="https://github.com/user-attachments/assets/1fe76e11-fc0c-49d2-8b62-281a7af5a653" />
 
-**Just In.1 (there's so much going on, I know):**
+Just In.1 (there's so much going on, I know):
 
 <img width="594" height="719" alt="Screenshot 2026-12-25 at 11 25 00 AM" src="https://github.com/user-attachments/assets/86cd7805-04ad-456c-ae20-8a06bb7081ed" />
 
-**Just In.2 (our life and savior tysm):**
+Just In.2 (our life and savior tysm):
 
 <img width="570" height="682" alt="Screenshot 2026-12-25 at 11 25 48 AM" src="https://github.com/user-attachments/assets/88c0877b-014c-421a-990b-fe2d8066faa8" />
 
