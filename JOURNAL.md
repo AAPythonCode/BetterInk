@@ -3,7 +3,7 @@ title: "BetterInk"
 github: "[https://github.com/AAPythonCode/BetterInk/](https://github.com/AAPythonCode/BetterInk/)"
 description: "Everything in a watch, but better.™"
 created_at: "2026-12-06"
-total_time: "27.5h"
+total_time: "35.5h"
 ---
 
 ## December 15th, 2026: Planned the features
