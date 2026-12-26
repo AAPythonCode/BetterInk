@@ -1,6 +1,18 @@
 # BetterInk
-The Watchy, a cool open-source watch made by SQFMI, was a great starting point for creating a DIY, open-source watch. However, it used older hardware and lacked many modern, consumer-focused features. So, my brother Aarnav and I decided to make it better! We started from scratch and added a color Sharp display, GPS, a LoRa antenna, a microphone, the latest ESP32-S3 chip, and even a QWIIC port for connecting external I2C modules! Now, that's how you make a watch... better.
+The [Watchy](https://watchy.sqfmi.com/), a cool open-source watch made by SQFMI, was a great starting point for creating a DIY, open-source watch. However, it used older hardware and lacked many modern, consumer-focused features. So, my brother Aarnav and I decided to make it better! We started from scratch and added a color Sharp display, GPS, a LoRa antenna, a microphone, the latest ESP32-S3 chip, and even a QWIIC port for connecting external I2C modules! Now, that's how you make a watch... better.
 
+## What does it include?
+Great question. On top of the original Watchy, we included...
+ - A USB-C port, as an upgrade from the older micro-usb port
+ - A colored E-Paper screen, to add color to the watch face and apps
+ - A custom-made driver for the E-Paper screen, as the older E-Ink version did not include one
+ - A GPS module to gather location data for potential live map directions
+ - A microphone, used for controlling Home Assistant devices and other apps
+ - A Qwiic port, to allow the watch to interface with external I2C modules and sensors
+ - And a LoRa radio, to allow the watch to interface with the [Meshtastic](https://meshtastic.org/) network (go check it out, it's really dang cool!)
+
+
+## Images 
 ### 3D Photos:
 
 | Front | Back |
