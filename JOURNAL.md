@@ -27,7 +27,7 @@ Here's the actual image of our whiteboard:
 
 **Total time spent: 1.5h**
 
-## December 22nd, 2026: Finished the Schematic!
+## December 20th, 2026: Finished the Schematic!
 That took long. VERY long...
 
 Why? Well, we had to check *just a few* datasheets from all of the components that we promptly decided on, which we then used as guidelines to wire the components to the ESP32-S3! It wasn't much of a hassle, but there were quite a few pages in those documents!
