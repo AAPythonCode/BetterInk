@@ -11,8 +11,12 @@ Great question. On top of the original Watchy, we included...
  - A Qwiic port, to allow the watch to interface with external I2C modules and sensors
  - And a LoRa radio, to allow the watch to interface with the [Meshtastic](https://meshtastic.org/) network (go check it out, it's really dang cool!)
 
+> [!NOTE]
+> There's some Q&A down below! Check it out for quick questions!
+
 
 ## Images 
+
 ### 3D Photos:
 
 | Front | Back |
@@ -51,4 +55,20 @@ Great question. On top of the original Watchy, we included...
 
 <img width="982" height="627" alt="Screenshot 2026-12-25 at 9 47 22 PM" src="https://github.com/user-attachments/assets/7ed81ab0-bb3c-49a8-9210-3f548e3bffa1" />
 
-ugh formatting :)
+
+
+> [!TIP]
+> Any questions? Look down below for some quick Q&A:
+
+
+
+### What is Qwiic?
+Qwiic is a plug-and-play sort of system - essentially, you can plug modules into a Qwiic port - and if there's code for it, it works INSTANTLY! You can't plug it in backwards - and no soldering!
+
+[!TIP]
+### What is LoRa?
+Wireless LoRa is a radio technology that handles how signals travel through the air. To build a working network on top of it, you pair a  radio chipset - in the BetterInk, we're using a Seeed Studio Wio - with a higher-level protocol like Meshtastic for peer-to-peer offline communtication!
+
+### What is Watchy by SQFMI?
+Watchy is an older project, developed by SQFMI, to bring the world's first highly-rated open-source watch to the market! Go check out their project on [their website](https://watchy.sqfmi.com/)!
+
