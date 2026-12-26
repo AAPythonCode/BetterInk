@@ -4,6 +4,7 @@ The Watchy, a cool open-source watch made by SQFMI, was a great starting point f
 > [!NOTE]
 > There's some Q&A down below! Check it out for quick questions!
 
+## Images:
 
 ### 3D Photos:
 
