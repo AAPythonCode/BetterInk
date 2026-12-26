@@ -14,9 +14,9 @@ Great question. On top of the original Watchy, we included...
 > [!NOTE]
 > There's some Q&A down below! Check it out for quick questions!
 
-## Images:
+## What does it look like?
 
-## Images 
+Feel free to admire it below! :)
 
 ### 3D Photos:
 
@@ -72,4 +72,7 @@ Wireless LoRa is a radio technology that handles how signals travel through the 
 
 ### What is Watchy by SQFMI?
 Watchy is an older project, developed by SQFMI, to bring the world's first highly-rated open-source watch to the market! Go check out their project on [their website](https://watchy.sqfmi.com/)!
+
+### How much does one cost?
+It's a bit pricey for just one - $249 - but that's mainly due to assembly and shipping!
 
