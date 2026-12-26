@@ -47,6 +47,8 @@ Great question. On top of the original Watchy, we included...
 |:---:|:---:|
 | <img width="223" alt="Boost Converter schematic" src="https://github.com/user-attachments/assets/49590463-331c-4515-86e8-e072944df314" /> | <img width="161" alt="Qwiic Port schematic" src="https://github.com/user-attachments/assets/aa15e2f1-7914-4987-add5-552d3a251636" /> |
 
-##### Full
+##### Full:
 
 <img width="982" height="627" alt="Screenshot 2026-12-25 at 9 47 22 PM" src="https://github.com/user-attachments/assets/7ed81ab0-bb3c-49a8-9210-3f548e3bffa1" />
+
+ugh formatting :)
