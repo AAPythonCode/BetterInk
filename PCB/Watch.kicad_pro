@@ -1,0 +1,1367 @@
+{
+  "board": {
+    "3dviewports": [],
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.049999999999999996,
+        "copper_line_width": 0.19999999999999998,
+        "copper_text_italic": false,
+        "copper_text_size_h": 1.5,
+        "copper_text_size_v": 1.5,
+        "copper_text_thickness": 0.3,
+        "copper_text_upright": false,
+        "courtyard_line_width": 0.049999999999999996,
+        "dimension_precision": 4,
+        "dimension_units": 3,
+        "dimensions": {
+          "arrow_length": 1270000,
+          "extension_offset": 500000,
+          "keep_text_aligned": true,
+          "suppress_zeroes": false,
+          "text_position": 0,
+          "units_format": 1
+        },
+        "fab_line_width": 0.09999999999999999,
+        "fab_text_italic": false,
+        "fab_text_size_h": 1.0,
+        "fab_text_size_v": 1.0,
+        "fab_text_thickness": 0.15,
+        "fab_text_upright": false,
+        "other_line_width": 0.09999999999999999,
+        "other_text_italic": false,
+        "other_text_size_h": 1.0,
+        "other_text_size_v": 1.0,
+        "other_text_thickness": 0.15,
+        "other_text_upright": false,
+        "pads": {
+          "drill": 0.762,
+          "height": 1.524,
+          "width": 1.524
+        },
+        "silk_line_width": 0.09999999999999999,
+        "silk_text_italic": false,
+        "silk_text_size_h": 1.0,
+        "silk_text_size_v": 1.0,
+        "silk_text_thickness": 0.09999999999999999,
+        "silk_text_upright": false,
+        "zones": {
+          "min_clearance": 0.5
+        }
+      },
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [
+        {
+          "marker": {
+            "error_type": "DRCET_SOLDERMASK_BRIDGE",
+            "position": {
+              "x_nm": "113620000",
+              "y_nm": "108010000"
+            },
+            "items": [
+              {
+                "value": "336fe507-3c11-49a2-8f7e-37091bed84eb"
+              },
+              {
+                "value": "e8746506-3c64-4aae-9bb0-662449f0edbd"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Microphone sound hole goes through its ground pad by design."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_SOLDERMASK_BRIDGE",
+            "position": {
+              "x_nm": "118650000",
+              "y_nm": "73938000"
+            },
+            "items": [
+              {
+                "value": "7cdc1032-0c7e-484a-b860-d04e8922b76c"
+              },
+              {
+                "value": "d894833d-4113-4e3e-ac19-bf65bfbaa3fb"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Printed WiFi antenna. It is meant to join its feed and ground."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_SOLDERMASK_BRIDGE",
+            "position": {
+              "x_nm": "120950000",
+              "y_nm": "73938000"
+            },
+            "items": [
+              {
+                "value": "bf4f3c86-5f34-4fb3-bbef-e60f0cd14852"
+              },
+              {
+                "value": "f8b610e4-b523-461e-a1b1-d38828854ab3"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Printed WiFi antenna. It is meant to join its feed and ground."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "125380000",
+              "y_nm": "93077000"
+            },
+            "items": [
+              {
+                "value": "0205aea3-a61d-472b-a342-4312479456f4"
+              },
+              {
+                "value": "09704ef3-7029-455c-9ed7-c8571168ca93"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "125729988",
+              "y_nm": "93077000"
+            },
+            "items": [
+              {
+                "value": "0205aea3-a61d-472b-a342-4312479456f4"
+              },
+              {
+                "value": "59230f82-3641-47af-aa2a-f59d5d1096e6"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "125545000",
+              "y_nm": "93077000"
+            },
+            "items": [
+              {
+                "value": "0205aea3-a61d-472b-a342-4312479456f4"
+              },
+              {
+                "value": "8bdce597-491d-49c9-ab05-25e46bf5ef49"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "123985000",
+              "y_nm": "93395000"
+            },
+            "items": [
+              {
+                "value": "0205aea3-a61d-472b-a342-4312479456f4"
+              },
+              {
+                "value": "c9e6a970-f645-4b35-9c5a-d965da2be036"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "123985000",
+              "y_nm": "93987000"
+            },
+            "items": [
+              {
+                "value": "0205aea3-a61d-472b-a342-4312479456f4"
+              },
+              {
+                "value": "fdfcf60f-b9c9-4684-8f4b-7cb789ea0c55"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "107675000",
+              "y_nm": "96615000"
+            },
+            "items": [
+              {
+                "value": "02a80556-79e2-4d0b-81b5-3b88466767de"
+              },
+              {
+                "value": "798b57be-b757-487d-835b-b4235122125e"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "134590000",
+              "y_nm": "97795000"
+            },
+            "items": [
+              {
+                "value": "0941638d-fcfb-435c-95cf-987dc88e0818"
+              },
+              {
+                "value": "09704ef3-7029-455c-9ed7-c8571168ca93"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "136325000",
+              "y_nm": "97157500"
+            },
+            "items": [
+              {
+                "value": "0941638d-fcfb-435c-95cf-987dc88e0818"
+              },
+              {
+                "value": "466db9e1-5d60-43d6-9411-09d2bf9df5e1"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "125380000",
+              "y_nm": "96035000"
+            },
+            "items": [
+              {
+                "value": "09622f73-3724-4a80-a530-c9f21b2b8299"
+              },
+              {
+                "value": "09704ef3-7029-455c-9ed7-c8571168ca93"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "125380000",
+              "y_nm": "95095000"
+            },
+            "items": [
+              {
+                "value": "09704ef3-7029-455c-9ed7-c8571168ca93"
+              },
+              {
+                "value": "38bd92af-512c-4a51-b745-541bde0dc76e"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "134455000",
+              "y_nm": "83033000"
+            },
+            "items": [
+              {
+                "value": "09704ef3-7029-455c-9ed7-c8571168ca93"
+              },
+              {
+                "value": "3d9e4ab4-f7a6-4222-b06e-99cdf696cd77"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "136325000",
+              "y_nm": "97795000"
+            },
+            "items": [
+              {
+                "value": "09704ef3-7029-455c-9ed7-c8571168ca93"
+              },
+              {
+                "value": "466db9e1-5d60-43d6-9411-09d2bf9df5e1"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "125380000",
+              "y_nm": "82705000"
+            },
+            "items": [
+              {
+                "value": "09704ef3-7029-455c-9ed7-c8571168ca93"
+              },
+              {
+                "value": "59230f82-3641-47af-aa2a-f59d5d1096e6"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "125545000",
+              "y_nm": "94555000"
+            },
+            "items": [
+              {
+                "value": "09704ef3-7029-455c-9ed7-c8571168ca93"
+              },
+              {
+                "value": "8bdce597-491d-49c9-ab05-25e46bf5ef49"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "132725000",
+              "y_nm": "97795000"
+            },
+            "items": [
+              {
+                "value": "09704ef3-7029-455c-9ed7-c8571168ca93"
+              },
+              {
+                "value": "a21b0b7b-0582-4016-bce8-72e86e0e2aac"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "125380000",
+              "y_nm": "97795000"
+            },
+            "items": [
+              {
+                "value": "09704ef3-7029-455c-9ed7-c8571168ca93"
+              },
+              {
+                "value": "f930b6b3-9959-443a-884f-ab7236ce6252"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "125380000",
+              "y_nm": "93935000"
+            },
+            "items": [
+              {
+                "value": "09704ef3-7029-455c-9ed7-c8571168ca93"
+              },
+              {
+                "value": "fdfcf60f-b9c9-4684-8f4b-7cb789ea0c55"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "116145000",
+              "y_nm": "76705000"
+            },
+            "items": [
+              {
+                "value": "0cfd45e2-2c4c-4ce8-8504-84e6b6ccfbb2"
+              },
+              {
+                "value": "7f5aff5c-574e-449d-9de4-1acb31fc1c27"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "119655000",
+              "y_nm": "78855000"
+            },
+            "items": [
+              {
+                "value": "0e316689-c1fd-424f-afa4-af69f653b8e9"
+              },
+              {
+                "value": "b69755c1-4108-47ca-a0ec-95e54229beb2"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "116745000",
+              "y_nm": "102832242"
+            },
+            "items": [
+              {
+                "value": "1492c3c9-4eff-45f6-b6cd-d9e53158fad7"
+              },
+              {
+                "value": "f5bdf037-9a42-477d-9392-36c783d3816c"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "127755000",
+              "y_nm": "106250000"
+            },
+            "items": [
+              {
+                "value": "236e8819-9664-4290-8643-0674a7428724"
+              },
+              {
+                "value": "24faa506-81f3-4d6b-90ce-4b4bcf9bc26a"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "117545000",
+              "y_nm": "104815000"
+            },
+            "items": [
+              {
+                "value": "24faa506-81f3-4d6b-90ce-4b4bcf9bc26a"
+              },
+              {
+                "value": "2ff05d5f-6b8e-49a7-b999-58e3563ccef7"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "116745000",
+              "y_nm": "104215000"
+            },
+            "items": [
+              {
+                "value": "24faa506-81f3-4d6b-90ce-4b4bcf9bc26a"
+              },
+              {
+                "value": "f5bdf037-9a42-477d-9392-36c783d3816c"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "129255000",
+              "y_nm": "75330000"
+            },
+            "items": [
+              {
+                "value": "2ac3827e-4bb7-44e6-a0d0-7e456414364d"
+              },
+              {
+                "value": "3cc2b82d-8e4a-48d8-a99f-1483276f484c"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "117655000",
+              "y_nm": "103005000"
+            },
+            "items": [
+              {
+                "value": "2ff05d5f-6b8e-49a7-b999-58e3563ccef7"
+              },
+              {
+                "value": "f5bdf037-9a42-477d-9392-36c783d3816c"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "118321827",
+              "y_nm": "103269882"
+            },
+            "items": [
+              {
+                "value": "2ff05d5f-6b8e-49a7-b999-58e3563ccef7"
+              },
+              {
+                "value": "ff660b7f-f5ed-4dc8-a759-4d4d0632d2d5"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "122605000",
+              "y_nm": "78615000"
+            },
+            "items": [
+              {
+                "value": "31895a84-067f-4a48-a951-c3241607e7fe"
+              },
+              {
+                "value": "b69755c1-4108-47ca-a0ec-95e54229beb2"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "116295000",
+              "y_nm": "82855000"
+            },
+            "items": [
+              {
+                "value": "370e04b6-731d-443e-9c2e-47c0fd5f186f"
+              },
+              {
+                "value": "59230f82-3641-47af-aa2a-f59d5d1096e6"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "116354988",
+              "y_nm": "81995000"
+            },
+            "items": [
+              {
+                "value": "370e04b6-731d-443e-9c2e-47c0fd5f186f"
+              },
+              {
+                "value": "5f4cdd99-0fad-4e72-89b4-38fd092a6b80"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "134455000",
+              "y_nm": "76225000"
+            },
+            "items": [
+              {
+                "value": "3d9e4ab4-f7a6-4222-b06e-99cdf696cd77"
+              },
+              {
+                "value": "983340b0-b0de-44c0-8715-7be68cbf9f33"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "116415000",
+              "y_nm": "77735000"
+            },
+            "items": [
+              {
+                "value": "444cb12d-3e87-43f9-ab5e-1d4f9c31fbf0"
+              },
+              {
+                "value": "7f5aff5c-574e-449d-9de4-1acb31fc1c27"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "134174384",
+              "y_nm": "76225000"
+            },
+            "items": [
+              {
+                "value": "560ce4a3-47a7-4648-b81a-af84af2220dd"
+              },
+              {
+                "value": "983340b0-b0de-44c0-8715-7be68cbf9f33"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "125729988",
+              "y_nm": "92745000"
+            },
+            "items": [
+              {
+                "value": "59230f82-3641-47af-aa2a-f59d5d1096e6"
+              },
+              {
+                "value": "8bdce597-491d-49c9-ab05-25e46bf5ef49"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "122355000",
+              "y_nm": "93295000"
+            },
+            "items": [
+              {
+                "value": "59230f82-3641-47af-aa2a-f59d5d1096e6"
+              },
+              {
+                "value": "ce003097-84c7-4c96-9b15-52922b10d63c"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "119829988",
+              "y_nm": "77405000"
+            },
+            "items": [
+              {
+                "value": "628fc03a-245a-45c3-8864-789f67e6d4dc"
+              },
+              {
+                "value": "b69755c1-4108-47ca-a0ec-95e54229beb2"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "132895000",
+              "y_nm": "101155000"
+            },
+            "items": [
+              {
+                "value": "665339ce-67e2-4f5a-9f21-26275785cf81"
+              },
+              {
+                "value": "b39c9056-a651-4f92-8abf-12164898786b"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "134255000",
+              "y_nm": "100245000"
+            },
+            "items": [
+              {
+                "value": "665339ce-67e2-4f5a-9f21-26275785cf81"
+              },
+              {
+                "value": "f953a668-839a-4bd7-b5b2-0c0d89c20295"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "133145000",
+              "y_nm": "77675000"
+            },
+            "items": [
+              {
+                "value": "67384173-eb1e-44ad-9239-68cc9724fe89"
+              },
+              {
+                "value": "983340b0-b0de-44c0-8715-7be68cbf9f33"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "128547136",
+              "y_nm": "99965000"
+            },
+            "items": [
+              {
+                "value": "7132d177-c402-4650-9634-d14cf89418d2"
+              },
+              {
+                "value": "f930b6b3-9959-443a-884f-ab7236ce6252"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "109525000",
+              "y_nm": "97182500"
+            },
+            "items": [
+              {
+                "value": "798b57be-b757-487d-835b-b4235122125e"
+              },
+              {
+                "value": "b2e5e8c7-e0c6-4535-8c0d-97655b2f49a5"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "125545000",
+              "y_nm": "93935000"
+            },
+            "items": [
+              {
+                "value": "8bdce597-491d-49c9-ab05-25e46bf5ef49"
+              },
+              {
+                "value": "fdfcf60f-b9c9-4684-8f4b-7cb789ea0c55"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "134255000",
+              "y_nm": "101005000"
+            },
+            "items": [
+              {
+                "value": "b39c9056-a651-4f92-8abf-12164898786b"
+              },
+              {
+                "value": "f953a668-839a-4bd7-b5b2-0c0d89c20295"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "123265000",
+              "y_nm": "93395000"
+            },
+            "items": [
+              {
+                "value": "c9e6a970-f645-4b35-9c5a-d965da2be036"
+              },
+              {
+                "value": "ce003097-84c7-4c96-9b15-52922b10d63c"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "123975000",
+              "y_nm": "94865000"
+            },
+            "items": [
+              {
+                "value": "c9e6a970-f645-4b35-9c5a-d965da2be036"
+              },
+              {
+                "value": "fdfcf60f-b9c9-4684-8f4b-7cb789ea0c55"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "123145000",
+              "y_nm": "95050000"
+            },
+            "items": [
+              {
+                "value": "c9e6a970-f645-4b35-9c5a-d965da2be036"
+              },
+              {
+                "value": "ff660b7f-f5ed-4dc8-a759-4d4d0632d2d5"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_OVERLAPPING_FOOTPRINTS",
+            "position": {
+              "x_nm": "117340000",
+              "y_nm": "102405000"
+            },
+            "items": [
+              {
+                "value": "f5bdf037-9a42-477d-9392-36c783d3816c"
+              },
+              {
+                "value": "ff660b7f-f5ed-4dc8-a759-4d4d0632d2d5"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Parts placed close on purpose. Checked in 3D: the parts do not touch."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_PADSTACK_INVALID",
+            "position": {
+              "x_nm": "113620000",
+              "y_nm": "108010000"
+            },
+            "items": [
+              {
+                "value": "336fe507-3c11-49a2-8f7e-37091bed84eb"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Microphone sound hole goes through its ground pad by design."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_CLEARANCE",
+            "position": {
+              "x_nm": "120950000",
+              "y_nm": "74200000"
+            },
+            "items": [
+              {
+                "value": "86842e33-2ee5-4907-aa70-6906582b7f99"
+              },
+              {
+                "value": "bf4f3c86-5f34-4fb3-bbef-e60f0cd14852"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Printed WiFi antenna. It is meant to join its feed and ground."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_SHORTING_ITEMS",
+            "position": {
+              "x_nm": "120950000",
+              "y_nm": "74200000"
+            },
+            "items": [
+              {
+                "value": "bf4f3c86-5f34-4fb3-bbef-e60f0cd14852"
+              },
+              {
+                "value": "e9cc9435-86d2-4de5-9a9b-bfbdda454829"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Printed WiFi antenna. It is meant to join its feed and ground."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_CLEARANCE",
+            "position": {
+              "x_nm": "118650000",
+              "y_nm": "74200000"
+            },
+            "items": [
+              {
+                "value": "657bb52d-aecc-4d78-955e-03170d282130"
+              },
+              {
+                "value": "7cdc1032-0c7e-484a-b860-d04e8922b76c"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Printed WiFi antenna. It is meant to join its feed and ground."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_HOLE_CLEARANCE",
+            "position": {
+              "x_nm": "111945000",
+              "y_nm": "88250000"
+            },
+            "items": [
+              {
+                "value": "8151521f-1c7a-47e6-8ea7-32af219362d9"
+              },
+              {
+                "value": "5a2c40d0-7309-4482-b21a-d3821518fc90"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "USB-C locating peg, as drawn in the standard KiCad footprint. 0.006 mm under."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_HOLE_CLEARANCE",
+            "position": {
+              "x_nm": "111945000",
+              "y_nm": "88250000"
+            },
+            "items": [
+              {
+                "value": "badecf37-766f-4793-94d3-3838b9285a40"
+              },
+              {
+                "value": "5a2c40d0-7309-4482-b21a-d3821518fc90"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "USB-C locating peg, as drawn in the standard KiCad footprint. 0.006 mm under."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_HOLE_CLEARANCE",
+            "position": {
+              "x_nm": "111945000",
+              "y_nm": "94350000"
+            },
+            "items": [
+              {
+                "value": "e0f6f60b-829a-4aa8-9107-a1b451ec9301"
+              },
+              {
+                "value": "df1a266d-c91b-4d2d-9644-bd51372964b2"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "USB-C locating peg, as drawn in the standard KiCad footprint. 0.006 mm under."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_HOLE_CLEARANCE",
+            "position": {
+              "x_nm": "111945000",
+              "y_nm": "94350000"
+            },
+            "items": [
+              {
+                "value": "5eead610-bfef-4284-9ce7-da0a31f6437f"
+              },
+              {
+                "value": "df1a266d-c91b-4d2d-9644-bd51372964b2"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "USB-C locating peg, as drawn in the standard KiCad footprint. 0.006 mm under."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_HOLE_CLEARANCE",
+            "position": {
+              "x_nm": "113620000",
+              "y_nm": "108010000"
+            },
+            "items": [
+              {
+                "value": "336fe507-3c11-49a2-8f7e-37091bed84eb"
+              },
+              {
+                "value": "e8746506-3c64-4aae-9bb0-662449f0edbd"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Microphone sound hole goes through its ground pad by design."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_SHORTING_ITEMS",
+            "position": {
+              "x_nm": "118400000",
+              "y_nm": "74188000"
+            },
+            "items": [
+              {
+                "value": "7cdc1032-0c7e-484a-b860-d04e8922b76c"
+              },
+              {
+                "value": "d894833d-4113-4e3e-ac19-bf65bfbaa3fb"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Printed WiFi antenna. It is meant to join its feed and ground."
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_SHORTING_ITEMS",
+            "position": {
+              "x_nm": "120500000",
+              "y_nm": "74188000"
+            },
+            "items": [
+              {
+                "value": "bf4f3c86-5f34-4fb3-bbef-e60f0cd14852"
+              },
+              {
+                "value": "f8b610e4-b523-461e-a1b1-d38828854ab3"
+              }
+            ],
+            "marker_type": "MT_DRC"
+          },
+          "comment": "Printed WiFi antenna. It is meant to join its feed and ground."
+        }
+      ],
+      "meta": {
+        "version": 2
+      },
+      "rule_severities": {
+        "annular_width": "error",
+        "clearance": "error",
+        "connection_width": "warning",
+        "copper_edge_clearance": "error",
+        "copper_sliver": "warning",
+        "courtyards_overlap": "error",
+        "diff_pair_gap_out_of_range": "error",
+        "diff_pair_uncoupled_length_too_long": "error",
+        "drill_out_of_range": "error",
+        "duplicate_footprints": "warning",
+        "extra_footprint": "warning",
+        "footprint": "error",
+        "footprint_type_mismatch": "ignore",
+        "hole_clearance": "error",
+        "hole_near_hole": "error",
+        "invalid_outline": "error",
+        "isolated_copper": "warning",
+        "item_on_disabled_layer": "error",
+        "items_not_allowed": "error",
+        "length_out_of_range": "error",
+        "lib_footprint_issues": "warning",
+        "lib_footprint_mismatch": "warning",
+        "malformed_courtyard": "error",
+        "microvia_drill_out_of_range": "error",
+        "missing_courtyard": "ignore",
+        "missing_footprint": "warning",
+        "net_conflict": "warning",
+        "npth_inside_courtyard": "ignore",
+        "padstack": "warning",
+        "pth_inside_courtyard": "ignore",
+        "shorting_items": "error",
+        "silk_edge_clearance": "warning",
+        "silk_over_copper": "warning",
+        "silk_overlap": "warning",
+        "skew_out_of_range": "error",
+        "solder_mask_bridge": "error",
+        "starved_thermal": "error",
+        "text_height": "warning",
+        "text_thickness": "warning",
+        "through_hole_pad_without_hole": "error",
+        "too_many_vias": "error",
+        "track_dangling": "warning",
+        "track_width": "error",
+        "tracks_crossing": "error",
+        "unconnected_items": "error",
+        "unresolved_variable": "error",
+        "via_dangling": "warning",
+        "zones_intersect": "error"
+      },
+      "rules": {
+        "max_error": 0.005,
+        "min_clearance": 0.1,
+        "min_connection": 0.0,
+        "min_copper_edge_clearance": 0.2,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.2,
+        "min_microvia_diameter": 0.19999999999999998,
+        "min_microvia_drill": 0.09999999999999999,
+        "min_resolved_spokes": 2,
+        "min_silk_clearance": 0.0,
+        "min_text_height": 0.7999999999999999,
+        "min_text_thickness": 0.08,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.1,
+        "min_via_annular_width": 0.05,
+        "min_via_diameter": 0.4,
+        "solder_mask_to_copper_clearance": 0.0,
+        "use_height_for_length_calcs": true
+      },
+      "teardrop_options": [
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 5,
+          "td_on_pad_in_zone": false,
+          "td_onpadsmd": true,
+          "td_onroundshapesonly": false,
+          "td_ontrackend": false,
+          "td_onviapad": true
+        }
+      ],
+      "teardrop_parameters": [
+        {
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_target_name": "td_round_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_target_name": "td_rect_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_target_name": "td_track_end",
+          "td_width_to_size_filter_ratio": 0.9
+        }
+      ],
+      "track_widths": [],
+      "via_dimensions": [],
+      "zones_allow_external_fillets": false
+    },
+    "layer_presets": [],
+    "viewports": []
+  },
+  "boards": [],
+  "cvpcb": {
+    "equivalence_files": []
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "Watch.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.1,
+        "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.17,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "via_diameter": 0.45,
+        "via_drill": 0.3,
+        "wire_width": 6
+      }
+    ],
+    "meta": {
+      "version": 3
+    },
+    "net_colors": null,
+    "netclass_assignments": null,
+    "netclass_patterns": []
+  },
+  "pcbnew": {
+    "last_paths": {
+      "gencad": "",
+      "idf": "",
+      "netlist": "",
+      "specctra_dsn": "",
+      "step": "",
+      "vrml": ""
+    },
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [],
+  "text_variables": {}
+}
