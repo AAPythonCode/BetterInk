@@ -46,14 +46,14 @@ The Watchy, a cool open-source watch made by SQFMI, was a great starting point f
 
 
 > [!TIP]
-> Any questions? Look down below for some quick Q&A:
+> Questions? Look down below for some quick Q&A:
 
 
 
 ### What is Qwiic?
 Qwiic is a plug-and-play sort of system - essentially, you can plug modules into a Qwiic port - and if there's code for it, it works INSTANTLY! You can't plug it in backwards - and no soldering!
 
-[!TIP]
+
 ### What is LoRa?
 Wireless LoRa is a radio technology that handles how signals travel through the air. To build a working network on top of it, you pair a  radio chipset - in the BetterInk, we're using a Seeed Studio Wio - with a higher-level protocol like Meshtastic for peer-to-peer offline communtication!
 
