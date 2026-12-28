@@ -23,6 +23,9 @@ Feel free to visit our [JunctionEDA link](https://junctioneda.com/p/8cb2fd61-175
 
 Feel free to admire it below! :)
 
+## How much does it cost?
+It costs $239.87, including taxes, shipping, and all of the components and the PCB + stencil.
+
 ### 3D Photos:
 
 | Front | Back |
