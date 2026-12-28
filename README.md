@@ -1,6 +1,9 @@
 # BetterInk
 The [Watchy](https://watchy.sqfmi.com/), a cool open-source watch made by SQFMI, was a great starting point for creating a DIY, open-source watch. However, it used older hardware and lacked many modern, consumer-focused features. So, my brother Aarnav and I decided to make it better! We started from scratch and added a color Sharp display, GPS, a LoRa antenna, a microphone, the latest ESP32-S3 chip, and even a QWIIC port for connecting external I2C modules! Now, that's how you make a watch... better.
 
+> [!NOTE]
+> There's some Q&A down below! Check it out for quick questions!
+
 ## What does it include?
 Great question. On top of the original Watchy, we included...
  - A USB-C port, as an upgrade from the older micro-usb port
@@ -11,8 +14,10 @@ Great question. On top of the original Watchy, we included...
  - A Qwiic port, to allow the watch to interface with external I2C modules and sensors
  - And a LoRa radio, to allow the watch to interface with the [Meshtastic](https://meshtastic.org/) network (go check it out, it's really dang cool!)
 
+## Where can I check it out on ECAD software?
+Feel free to visit our [JunctionEDA link](https://junctioneda.com/p/8cb2fd61-175b-47f4-8a28-e39f0c421764/edit?doc=b6778b90-1064-40a1-9fed-4c0b43ae9227) to look at the PCB and schematic for yourself.
 > [!NOTE]
-> There's some Q&A down below! Check it out for quick questions!
+> The link is read-only, so you'll only able to view it as a spectator!
 
 ## What does it look like?
 
