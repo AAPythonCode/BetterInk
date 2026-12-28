@@ -1,0 +1,67 @@
+Designator,Part Name,Quantity,Quantity per Board,MFR Part Number,Link,Description,Vendor,Unit Price (USD),Extended Price (USD)
+U3,Li-ion charger IC,10,1,TP4054,https://www.lcsc.com/product-detail/C382138.html,Linear Charging IC Lithium-ion/Polymer SOT-23-5,LCSC,0.0547,0.55
+"R1, R3, R18, R20, R24",Resistor 10kΩ 0402,100,5,0402WGF1002TCE,https://www.lcsc.com/product-detail/C25744.html,10kΩ ±1% 62.5mW 0402 Thick Film Resistor,LCSC,0.001,0.10
+"R2, R4, R6, R7, R8, R10, R11, R12, R15",Resistor 100kΩ 0402,100,9,0402WGF1003TCE,https://www.lcsc.com/product-detail/C25741.html,100kΩ ±1% 62.5mW 0402 Thick Film Resistor,LCSC,0.001,0.10
+"R5, R14",Resistor 51kΩ 0402,100,2,0402WGF5102TCE,https://www.lcsc.com/product-detail/C25794.html,51kΩ ±1% 62.5mW 0402 Thick Film Resistor,LCSC,0.001,0.10
+R9,Resistor 360kΩ 0402,100,1,0402WGF3603TCE,https://www.lcsc.com/product-detail/C45956.html,360kΩ ±1% 62.5mW 0402 Thick Film Resistor,LCSC,0.0009,0.09
+R13,Resistor 1kΩ 0402,100,1,0402WGF1001TCE,https://www.lcsc.com/product-detail/C11702.html,1kΩ ±1% 62.5mW 0402 Thick Film Resistor (free sample),LCSC,0,0.00
+"R16, R17",Resistor 5.1kΩ 0402,100,2,0402WGF5101TCE,https://www.lcsc.com/product-detail/C25905.html,5.1kΩ ±1% 62.5mW 0402 Thick Film Resistor (free sample),LCSC,0,0.00
+"SW1, SW2, SW3, SW4",Side tactile switch,10,4,EVQPUC02K,https://www.lcsc.com/product-detail/C79174.html,"Tactile Switch SPST 2.2N 1.65mm PC Pin 4.7mm x 4.5mm Surface Mount, Right Angle",LCSC,0.1861,1.86
+U1,Reset supervisor IC,2,1,SR2HARU,https://www.lcsc.com/product-detail/C2066502.html,Manual reset input Active Low 1.65V~5.5V 1 UDFN-6(1.3x1.6) Supervisors RoHS,LCSC,1.5626,3.13
+"C2, C3, C4, C15, C22",Capacitor 1uF 25V 0402,100,5,CL05A105KA5NQNC,https://www.lcsc.com/product-detail/C52923.html,1uF ±10% 25V Ceramic Capacitor X5R 0402 (free sample),LCSC,0,0.00
+U4,ESP32-S3 SoC,2,1,ESP32-S3FH4R2,https://www.lcsc.com/product-detail/C3013940.html,-104.5dBm 21dBm 2.4GHz LX7 3V~3.6V QFN-56(7x7) RF Transceiver ICs RoHS,LCSC,3.4516,6.90
+U5,USB ESD protection,5,1,USBLC6-2P6,https://www.lcsc.com/product-detail/C15999.html,17VC Clamp 5A@8/20us Ipp ESD DIODE SOT-666-6,LCSC,0.2858,1.43
+U6,Accelerometer,2,1,BMA456,https://www.lcsc.com/product-detail/C189518.html,LGA-12(2x2) Accelerometers RoHS,LCSC,3.1161,6.23
+U7,5V boost converter,2,1,TPS61222DCKR,https://www.lcsc.com/product-detail/C116461.html,Boost Fixed 5V 200mA SC-70-6(SOT-363) DC DC Switching Regulator RoHS,LCSC,0.7129,1.43
+U8,GPS/GNSS module,2,1,MAX-M10S-00B,https://www.lcsc.com/product-detail/C4153167.html,1.5m -167dBm 1.76V~3.6V LCC-18(9.7x10.1) RF Receivers RoHS,LCSC,9.9332,19.87
+Y1,Crystal 32.768kHz,5,1,"SC-20S,32.768kHz,20PPM,7pF",https://www.lcsc.com/product-detail/C97602.html,Crystal 32.768kHz ±20ppm 7pF SMD2012-2P,LCSC,0.2586,1.29
+Y2,Crystal SMD2520,5,1,8Z40000055,https://www.lcsc.com/product-detail/C706805.html,10pF SMD2520-4P Crystals RoHS,LCSC,0.1747,0.87
+Q1,P-channel MOSFET,20,1,CJ2301 S1,https://www.lcsc.com/product-detail/C8547.html,P-Channel 20V 2.3A 0.35W Surface Mount SOT-23,LCSC,0.0267,0.53
+"C1, C10, C25",Capacitor 10uF 6.3V 0402,100,3,CL05A106MQ5NUNC,https://www.lcsc.com/product-detail/C15525.html,10uF ±20% 6.3V Ceramic Capacitor X5R 0402,LCSC,0.0139,1.39
+"C5, C6, C11, C12, C13, C14, C21, C27, C29, C30",Capacitor 100nF 16V 0402,100,10,CL05B104KO5NNNC,https://www.lcsc.com/product-detail/C1525.html,100nF ±10% 16V Ceramic Capacitor X7R 0402,LCSC,0.0021,0.21
+"C7, C9",Capacitor 3pF 50V 0402,100,2,0402CG3R0C500NT,https://www.lcsc.com/product-detail/C1564.html,3pF 50V Ceramic Capacitor C0G 0402,LCSC,0.0022,0.22
+"C16, C19",Capacitor 15pF 50V 0402,100,2,0402CG150J500NT,https://www.lcsc.com/product-detail/C1548.html,15pF ±5% 50V Ceramic Capacitor C0G 0402,LCSC,0.0016,0.16
+C32,Capacitor 4.7uF 16V 0603,20,1,CL10A475KO8NNNC,https://www.lcsc.com/product-detail/C19666.html,4.7uF ±10% 16V Ceramic Capacitor X5R 0603,LCSC,0.0115,0.23
+"C33, C34",Capacitor 100nF 50V 0603,100,2,CC0603KRX7R9BB104,https://www.lcsc.com/product-detail/C14663.html,100nF ±10% 50V Ceramic Capacitor X7R 0603,LCSC,0.0043,0.43
+D1,Schottky diode 30V,20,1,MBR0530,https://www.lcsc.com/product-detail/C77336.html,Diode 30V 500mA Surface Mount SOD-123,LCSC,0.0372,0.74
+D2,Schottky diode 40V,50,1,DS14W,https://www.lcsc.com/product-detail/C108809.html,Diode 40V 1A Surface Mount SOD-123F,LCSC,0.0206,1.03
+FPC1,FPC connector 10-pin,2,1,527461071,https://www.lcsc.com/product-detail/C3170040.html,"FFC/FPC Connector 10 Position 0.5mm Pitch Bottom Contact Surface Mount, Right Angle -20℃~+85℃",LCSC,0.3017,0.60
+J1,Connector header 2-pin 1.25mm,10,1,532610271,https://www.lcsc.com/product-detail/C177225.html,"Connector Header 2 position 1.25mm Pitch 1A Surface Mount, Right Angle -40℃~+105℃",LCSC,0.1489,1.49
+J4,JST SH connector 4-pin 1mm,5,1,SM04B-SRSS-TB(LF)(SN),https://www.lcsc.com/product-detail/C160404.html,"Connector Header 4 position 1mm Pitch 1A Surface Mount, Right Angle -25℃~+85℃",LCSC,0.2286,1.14
+J5,U.FL antenna connector,5,1,U.FL-R-SMT-1(10),https://www.lcsc.com/product-detail/C88373.html,Connector Receptacle IPEX Male Pin 50Ω Surface Mount,LCSC,0.209,1.05
+L1,Inductor 7.5nH 0402,50,1,LQG15HS7N5J02D,https://www.lcsc.com/product-detail/C98001.html,550mA 7.5nH ±5% 240mΩ 0402 Fixed Inductors RoHS,LCSC,0.0211,1.06
+L3,Inductor 24nH,50,1,MLG1005S24NHTD25,https://www.lcsc.com/product-detail/C404641.html,24nH Multilayer Inductor 350mA 430mΩ Standard AEC-Q200,LCSC,0.0129,0.65
+Q2,NPN transistor,50,1,S8050,https://www.lcsc.com/product-detail/C364312.html,Bipolar (BJT) Transistor NPN 25V 500mA 150MHz 300mW Surface Mount SOT-23,LCSC,0.013,0.65
+"C8, C20, C26, C28, C31",Capacitor 10uF 0603,20,5,0603X106K100CT,https://www.lcsc.com/product-detail/C2840513.html,10uF ±10% Ceramic Capacitor X5R 0603,LCSC,0.0283,0.57
+U2,3.3V LDO regulator,10,1,DS8562-33S5,https://www.lcsc.com/product-detail/C5884114.html,"3.3V Positive Fixed SOT23-5 Linear, Low Drop Out (LDO) Regulator",LCSC,0.0474,0.47
+"C17, C18",Capacitor 10pF 50V 0402,100,2,GRM1555C1H100JA01D,https://www.lcsc.com/product-detail/C76946.html,10pF ±5% 50V Ceramic Capacitor C0G 0402,LCSC,0.0077,0.77
+C23,Capacitor 1uF 50V 0603,10,1,GRT188R61H105KE13D,https://www.lcsc.com/product-detail/C126631.html,1uF ±10% 50V Ceramic Capacitor X5R 0603,LCSC,0.0428,0.43
+,Shipping,,,,,"Global Direct Standard Line, 10-18 business days",LCSC,,10.29
+,Tax,,,,,No tax line at checkout; LCSC says duties and taxes are the buyer's responsibility,LCSC,,
+,JCD 8586 2-in-1 soldering station,1,,8586,https://www.aliexpress.com/item/3256812468818067.html,"SMD rework hot air gun and solder iron, digital display, ESD safe; option 8586 / 110V US plug / ships from United States",AliExpress (JCD Welding Tools2 Store),30.39,30.39
+,"Sn63Pb37 leaded solder paste, 50g",1,,,https://www.aliexpress.com/item/3256812801297016.html,183°C syringe solder paste for BGA reballing / PCB repair; option Sn63Pb37-50g/1pcs,AliExpress (EMA Global Direct Store),15.75,15.75
+,Shipping,,,,,Free shipping on both items,AliExpress,,0.00
+,Tax,,,,,"Listed at checkout as ""Additional charges""; appears to be sales tax (about 10.2%)",AliExpress,,4.72
+,BetterInk PCB (gerbers_Y8),5,,,https://jlcpcb.com/user-center/orders/,"4-layer FR-4 TG135, 33.5 x 42 mm, 1.6 mm, green, white silkscreen, HASL (with lead), 1 oz outer / 0.5 oz inner copper; order Y8-12172955A",JLCPCB,0.40,2.00
+,SMT stencil (gerbers_Y8),1,,,https://jlcpcb.com/user-center/orders/,"Top-side solder paste stencil, 380 x 280 mm, nano-coating; order SO12612290354-12172955A",JLCPCB,17.16,17.16
+,Shipping,,,,,Global Standard Direct Line,JLCPCB,,26.13
+,Payment fee,,,,,Depends on the payment method chosen at checkout,JLCPCB,,0.50
+,Tax,,,,,Sales tax,JLCPCB,,2.01
+U10,MEMS microphone (PDM),1,1,IM73D122V01XTMA1,https://www.digikey.com/en/products/detail/infineon-technologies/IM73D122V01XTMA1/16999563,MIC MEMS DIGITAL PDM OMNI -26DB,DigiKey,2.73,2.73
+,GPS antenna,1,,2065600050,https://www.digikey.com/en/products/detail/molex/2065600050/9095475,RF ANT 1.561/1.575GHZ FLAT 50MM,DigiKey,3.88,3.88
+,LoRa antenna 868/915MHz,1,,2111400100,https://www.digikey.com/en/products/detail/molex/2111400100/9953925,868/915MHZ FLEXIBLE ANTENNA 100MM,DigiKey,2.61,2.61
+M1,Vibration motor,1,1,1201,https://www.digikey.com/en/products/detail/adafruit-industries-llc/1201/5353637,VIBRATION ERM MTR 11000 RPM 5V (Adafruit),DigiKey,1.95,1.95
+L2,Inductor 4.7uH,1,1,SDCL1V2010-4R7M-R,https://www.digikey.com/en/products/detail/eaton-electronics-division/SDCL1V2010-4R7M-R/14564364,FIXED IND 4.7UH 800MA 405 MOHM,DigiKey,0.19,0.19
+J3,USB-C connector,1,1,USB4105-GF-A,https://www.digikey.com/en/products/detail/gct/USB4105-GF-A/11198441,CONN RCP USB2.0 TYP C 16P SMD RA,DigiKey,0.80,0.80
+,Shipping,,,,,USPS Ground Advantage,DigiKey,,4.99
+,Tariff,,,,,Estimated; on the inductor and USB-C connector,DigiKey,,0.24
+,Tax,,,,,Sales tax (estimated),DigiKey,,1.27
+,"1.33"" Sharp color memory display",1,,DM-TFT13-330,https://www.displaymodule.com/products/1-33-inch-128x128-tft-lcd-dm-tft13-330,"1.33"" Sharp Color Memory TFT Display 128x128 (part number is the DisplayModule SKU)",DisplayModule,14.90,14.90
+,Shipping,,,,,"Standard, 5 to 9 days",DisplayModule,,25.00
+,Tax,,,,,No tax line at checkout,DisplayModule,,
+U14,Wio-SX1262 LoRa module,1,1,114993390,https://www.seeedstudio.com/Wio-SX1262-Wireless-Module-p-5981.html,"Wio-SX1262 LoRa Wireless Module (Tape Reel), SX1262 embedded, supports LoRa & LoRaWAN on EU868 & US915; on back order",Seeed Studio,4.99,4.99
+,Shipping,,,,,"US_GOFO_Ground, 5-10 working days (free)",Seeed Studio,,0.00
+,Tax,,,,,Sales tax,Seeed Studio,,0.51
+,LiPo battery 3.7V 500mAh,1,,503035,https://www.amazon.com/gp/product/B0BJPG4B72/?smid=AS5TMBFVXJUSD&psc=1,"KBT 3.7V 500mAh Li-Polymer Battery, 503035 Lipo Rechargeable Lithium-ion; arriving Jan 20 - Feb 2, 2027 (503035 is the cell size code)",Amazon (KBT BATTERY-HK),8.99,8.99
+,Shipping,,,,,Free,Amazon,,0.00
+,Tax,,,,,Sales tax (estimated),Amazon,,0.92
